@@ -1,16 +1,25 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+//Screens
+import Home from './Screens/Home';
+import Tarefas from './Screens/Tarefas';
+
+//Components
 import Header from './Components/Header';
+
+// imagens
+import logo from './Assets/images/jarvis-logo-classic.png';
 
 function App() {
   return (
-    <div>
-      <Header/>
-      <p>primeira versão</p>
-    </div>
-  );
+    <BrowserRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} /> 
+        <Route path="/tarefas" element={<Tarefas />} /> 
+      </Routes>
+    </BrowserRouter>
+  );S
 }
 
 export default App;
-
-
-// Esse componente é a interface (oque é mostrado) o main.jsx inicializa o React e renderiza o componente App e index.html da a estrutura ao elemento root
-// Os imports chamam mais componentes desponibilizando para serem usados no return

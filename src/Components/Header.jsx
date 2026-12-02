@@ -1,10 +1,24 @@
-import '../Assets/Styles/Header.css'
+import logo from '../Assets/images/jarvis-logo-classic.png';
+import '../Assets/Styles/Header.css';
 
 function Header() {
   return (
     <header className="header">
-      <h1>J.A.R.V.I.S</h1>
-      <p>classic</p>
+
+      {/* Espaço esquerdo */}
+      <div className="header-left"></div>
+
+      {/* Logo centralizada */}
+      <img
+        src={logo}
+        alt="Logo Jarvis"
+        className="header-logo"
+      />
+
+      {/* Botão de menu */}
+      <button className="header-menu">
+        ☰
+      </button>
 
     </header>
   );
