@@ -1,0 +1,9 @@
+/* Fica fixo atrás de tudo e cobre 100% da tela */
+.background {
+    position: fixed;
+    inset: 0; /* top, right, bottom e left = 0 */
+    z-index: -1;
+
+    /* cinza em cima (mesma cor do header) clareando até branco */
+    background: linear-gradient(to bottom, #b9b9b9 20%, #ffffff 50%);
+}

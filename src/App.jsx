@@ -6,6 +6,7 @@ import Tarefas from './Screens/Tarefas';
 
 //Components
 import Header from './Components/Header';
+import Background from './Components/Background';
 
 // imagens
 import logo from './Assets/images/jarvis-logo-classic.png';
@@ -13,13 +14,14 @@ import logo from './Assets/images/jarvis-logo-classic.png';
 function App() {
   return (
     <BrowserRouter>
+      <Background />
       <Header />
       <Routes>
         <Route path="/" element={<Home />} /> 
         <Route path="/tarefas" element={<Tarefas />} /> 
       </Routes>
     </BrowserRouter>
-  );S
+  );
 }
 
 export default App;

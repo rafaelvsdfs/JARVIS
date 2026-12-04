@@ -1,5 +1,6 @@
 import logo from '../Assets/images/jarvis-logo-classic.png';
-import '../Assets/Styles/Header.css';
+import Hamburguer from '../Assets/images/Hamburguer-menu.png';
+import '../Assets/Styles/Header.css'; 
 
 function Header() {
   return (
@@ -17,7 +18,11 @@ function Header() {
 
       {/* Botão de menu */}
       <button className="header-menu">
-        ☰
+        <img
+          src={Hamburguer}
+          alt="Logo Jarvis"
+          className="header-hamburguer"
+        />
       </button>
 
     </header>
